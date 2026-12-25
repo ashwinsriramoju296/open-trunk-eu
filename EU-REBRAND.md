@@ -1,6 +1,9 @@
-# OPEN-TRUNK-EU (EU rebrand)
+# trunk-radio-eu
 
-Fork of a GPL-3.0 project. Original copyright and license notice stay in place. This fork stays open source under GPL-3.0 and is contributed back.
+EU rebrand of [DSheirer/sdrtrunk](https://github.com/DSheirer/sdrtrunk), a trunked radio decoder and scanner for SDR receivers.
 
-- EU name: OPEN-TRUNK-EU
-- Domain: Telecom / trunked radio decoding
+- Licence: GPL-3.0. Upstream licence, notices and credits are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: decodes digital trunked radio (P25, DMR and more) and plays and records channels.
+- What changed: README title, intro and badges; this notice. Flags, formats and public APIs are unchanged.
+- Buyer use case: EU public safety and radio teams need an open trunked radio monitor they can audit and adapt.
