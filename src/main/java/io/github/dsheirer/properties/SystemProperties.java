@@ -210,7 +210,7 @@ public class SystemProperties
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.append("sdrtrunk");
+            sb.append("Trunk Radio EU");
 
             Manifest manifest = getManifest(SDRTrunk.class);
 
@@ -228,7 +228,7 @@ public class SystemProperties
 
                         if(gitDescribe != null && !gitDescribe.equals("unknown"))
                         {
-                            sb.append(" (").append(gitDescribe).append(")");
+                            sb.append(" (").append*gitDescribe).append(")");
                         }
                     }
                     else
